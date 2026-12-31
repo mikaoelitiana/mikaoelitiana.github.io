@@ -19,7 +19,7 @@
   },
   "homepage": "https://github.com/mikaoelitiana/resume#readme",
   "dependencies": {
-    "jsonresume-theme-kwan": "git+https://github.com/mikaoelitiana/jsonresume-theme-kwan-fr.git",
+    "jsonresume-theme-kwan": "https://codeload.github.com/icoloma/jsonresume-theme-kwan/tar.gz/11c03c88e754a0e7b558e94656d4c6d9d1eab807",
     "resume-cli": "^3.7.3",
     "underscore": "^1.13.8",
     "underscore.string": "^3.3.5"
