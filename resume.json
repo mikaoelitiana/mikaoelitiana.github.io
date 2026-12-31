@@ -34,13 +34,29 @@
   },
   "work": [
     {
+      "company": "Isentroniq",
+      "position": "Ingénieur logiciel senior",
+      "startDate": "2026-05",
+      "summary": "Conception et développement de logiciels."
+    },
+    {
+      "company": "Symbiotic Security",
+      "position": "Ingénieur logiciel senior",
+      "startDate": "2026-04",
+      "endDate": "2026-05",
+      "summary": "Poste basé à Paris, en organisation hybride."
+    },
+    {
       "company": "Busbud",
-      "position": "Senior software engineer",
+      "position": "Senior Software Developer",
       "website": "https://busbud.com",
       "startDate": "2022-04-26",
-      "summary": "Busbud est un aggregateur de billets de bus dans le monde entier. Son objectif est de faciliter l'accès aux transports durables.",
+      "endDate": "2025-12",
+      "summary": "Développement du site busbud.com, où les clients achètent leurs billets de bus et gèrent leurs voyages.",
       "highlights": [
-        "Stack: React, Typescript, NodeJs, Google Cloud, PostgreSQL"
+        "Contribution à la création de l'option Cancel For Any Reason pour les voyages susceptibles de changer lorsque les transporteurs n'autorisent pas les remboursements.",
+        "Backend Node.js avec une approche Domain-Driven Design et frontend React.",
+        "Stack: React, Typescript, NodeJs, Kubernetes, Google Cloud, PostgreSQL"
       ]
     },
     {
@@ -49,9 +65,12 @@
       "website": "https://alkemics.com",
       "startDate": "2020-10-01",
       "endDate": "2022-04-25",
-      "summary": "Alkemics est une plateforme d'echange de données et de collaboration entre producteurs et distributeurs.",
+      "summary": "Développement full-stack d'une application B2B utilisée dans le secteur du retail, avec des services backend en Python et un frontend React.",
       "highlights": [
-        "Stack: React, Typescript, Python, Go, MySQL, Elastic Search"
+        "Mise en place d'outils comme SonarQube pour améliorer la qualité du code.",
+        "Migration de la suite de tests de Mocha vers Jest.",
+        "Création d'un club de lecture pour développeurs, avec des sujets comme les micro-frontends.",
+        "Stack: React, Typescript, NodeJs, Python, Go, MySQL, Elastic Search"
       ]
     },
     {
