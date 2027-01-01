@@ -1,0 +1,13 @@
+{
+  "name": "jsonresume-theme-kwan-localized",
+  "version": "0.0.2",
+  "private": true,
+  "description": "Localized version of the Kwan JSON Resume theme by Nacho Coloma.",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/icoloma/jsonresume-theme-kwan.git"
+  },
+  "author": "Nacho Coloma <icoloma@gmail.com>",
+  "license": "MIT"
+}

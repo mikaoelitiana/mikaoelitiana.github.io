@@ -1,10 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
   <head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Mika ANDRIANARIJAONA</title>
+    <title>Mika ANDRIANARIJAONA — Développeur full-stack senior</title>
+    <meta name="description" content="CV de Mika ANDRIANARIJAONA, développeur full-stack senior.">
+    <link rel="canonical" href="https://mikaoelitiana.github.io/">
+    <link rel="alternate" hreflang="fr" href="https://mikaoelitiana.github.io/">
+    <link rel="alternate" hreflang="en" href="https://mikaoelitiana.github.io/en/">
+    <link rel="alternate" hreflang="x-default" href="https://mikaoelitiana.github.io/">
     <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
     <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css">
     <link href='//fonts.googleapis.com/css?family=Lato:400,500,600,700|Open+Sans:400,500,600,700' rel='stylesheet' type='text/css'>
@@ -433,24 +438,48 @@ h4 > .fa {
     font-size: 100%;
   }
 }
+.language-switcher {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 12px 0;
+}
+.language-switcher a {
+  color: #357ebd;
+  font-size: 14px;
+  font-weight: 600;
+}
+.language-switcher a[aria-current="page"] {
+  color: #333333;
+  text-decoration: underline;
+}
+@media print {
+  .language-switcher {
+    display: none;
+  }
+}
 
     </style>
   </head>
 
   <body itemscope itemtype="http://schema.org/Person">
-    
     <div class="container">
+      <nav class="language-switcher" aria-label="Choix de la langue">
+          <a href="/" hreflang="fr" lang="fr" aria-current="page">Français</a>
+          <a href="/en/" hreflang="en" lang="en">English</a>
+      </nav>
+
       <section class="row">
         <div class="card-wrapper">
           <div class="card">
             <div class="profile-card">
                 <div class="profile-pic">
-                  <img class="media-object img-circle center-block"  data-src="holder.js/100x100"
+                  <img class="media-object img-circle center-block" data-src="holder.js/100x100"
                     alt="Mika ANDRIANARIJAONA" src="//www.gravatar.com/avatar/3b8fec5003b5293b197fd0824dc04f92?s&#x3D;100&amp;r&#x3D;pg&amp;d&#x3D;mm" itemprop="image">
                 </div>
                 <div class="contact-details">
                   <div class="name-and-profession">
-                    <h3 class="text-bolder name" itemprop="name"> Mika ANDRIANARIJAONA</h3>
+                    <h3 class="text-bolder name" itemprop="name">Mika ANDRIANARIJAONA</h3>
                     <h5 class="text-muted" itemprop="jobTitle">Développeur full-stack senior</h5>
                   </div>
 
@@ -486,21 +515,20 @@ h4 > .fa {
                     </div>
 
                 </div>
-                
             </div>
             <hr>
 
             <div class="social-links">
                 <a class="social-link" href="https://github.com/mikaoelitiana" target="_blank">
-                  <span class="fa fa-github fa-2x"></span> 
+                  <span class="fa fa-github fa-2x"></span>
                   <span class="social-link-text">https://github.com/mikaoelitiana</span>
                 </a>
                 <a class="social-link" href="https://twitter.com/mikaoelitiana" target="_blank">
-                  <span class="fa fa-twitter fa-2x"></span> 
+                  <span class="fa fa-twitter fa-2x"></span>
                   <span class="social-link-text">https://twitter.com/mikaoelitiana</span>
                 </a>
                 <a class="social-link" href="https://linkedin.com/in/mikaoelitiana" target="_blank">
-                  <span class="fa fa-linkedin fa-2x"></span> 
+                  <span class="fa fa-linkedin fa-2x"></span>
                   <span class="social-link-text">https://linkedin.com/in/mikaoelitiana</span>
                 </a>
             </div>
@@ -513,12 +541,12 @@ h4 > .fa {
         <div class="card-wrapper">
           <div class="card background-card">
 
-            <h4 id="about"> <span class="fa fa-lg fa-user"></span> <span class="title">A propos de moi</span> </h4>
+            <h4 id="about"><span class="fa fa-lg fa-user"></span> <span class="title">À propos de moi</span></h4>
             <div class="card-nested" itemprop="description">
-              <p> Passioné par la programmation depuis l&#x27;adoléscence, j&#x27;ai commencé à programmer sur une vielle calculatrice SHARP EL-5500 de mon père avec le language Basic. J&#x27;ai par la suite décidé de suivre une école d&#x27;informatique pour approfondir mes connaissance et pouvoir vivre de cette passion. Je travaille aujourd&#x27;hui comme dévéloppeur Javascript ainsi que d&#x27;autres techologies selon les besoins. J&#x27;ai une expérience très riche avec React, React Native, Node.js, Elixir, Objective C et Java ou Python. J&#x27;utilise au quotidien plusieurs outils et technologie d&#x27;intégration continu et de devops comme Docker, Gitlab Ci ou Jenkins. </p>
+              <p>Passioné par la programmation depuis l&#x27;adoléscence, j&#x27;ai commencé à programmer sur une vielle calculatrice SHARP EL-5500 de mon père avec le language Basic. J&#x27;ai par la suite décidé de suivre une école d&#x27;informatique pour approfondir mes connaissance et pouvoir vivre de cette passion. Je travaille aujourd&#x27;hui comme dévéloppeur Javascript ainsi que d&#x27;autres techologies selon les besoins. J&#x27;ai une expérience très riche avec React, React Native, Node.js, Elixir, Objective C et Java ou Python. J&#x27;utilise au quotidien plusieurs outils et technologie d&#x27;intégration continu et de devops comme Docker, Gitlab Ci ou Jenkins.</p>
             </div>
 
-            <h4 id="work-experience"> <span class="fa fa-lg fa-pencil-square-o"></span> <span class="title">Experience</span> </h4>
+            <h4 id="work-experience"><span class="fa fa-lg fa-pencil-square-o"></span> <span class="title">Expérience</span></h4>
             <ul class="list-unstyled">
                 <li class="card-nested">
                   <div class="content has-sidebar">
@@ -528,13 +556,12 @@ h4 > .fa {
                     </p>
                     <p class="text-muted">
                       <small>
-                        <span class="space-right"> May 2026 -  Present  </span>
-                         <span> <i class="fa fa-clock-o icon-left"></i> 8 mois </span> 
+                        <span class="space-right">mai 2026 - Présent</span>
+                         <span><i class="fa fa-clock-o icon-left"></i> 8 mois</span>
                       </small>
                     </p>
                     <p>Conception et développement de logiciels.</p>
                   </div>
-
                 </li>
                 <li class="card-nested">
                   <div class="content has-sidebar">
@@ -544,13 +571,12 @@ h4 > .fa {
                     </p>
                     <p class="text-muted">
                       <small>
-                        <span class="space-right"> Apr 2026 -  May 2026  </span>
-                         <span> <i class="fa fa-clock-o icon-left"></i> 30 jours </span> 
+                        <span class="space-right">avr. 2026 - mai 2026</span>
+                         <span><i class="fa fa-clock-o icon-left"></i> 30 jours</span>
                       </small>
                     </p>
                     <p>Poste basé à Paris, en organisation hybride.</p>
                   </div>
-
                 </li>
                 <li class="card-nested">
                   <div class="content has-sidebar">
@@ -560,18 +586,17 @@ h4 > .fa {
                     </p>
                     <p class="text-muted">
                       <small>
-                        <span class="space-right"> Apr 2022 -  Dec 2025  </span>
-                         <span> <i class="fa fa-clock-o icon-left"></i> 3 ans 7 mois </span> 
+                        <span class="space-right">avr. 2022 - déc. 2025</span>
+                         <span><i class="fa fa-clock-o icon-left"></i> 3 ans 7 mois</span>
                       </small>
                     </p>
                     <p>Développement du site busbud.com, où les clients achètent leurs billets de bus et gèrent leurs voyages.</p>
                       <ul>
-                          <li> Contribution à la création de l&#x27;option Cancel For Any Reason pour les voyages susceptibles de changer lorsque les transporteurs n&#x27;autorisent pas les remboursements. </li>
-                          <li> Backend Node.js avec une approche Domain-Driven Design et frontend React. </li>
-                          <li> Stack: React, Typescript, NodeJs, Kubernetes, Google Cloud, PostgreSQL </li>
+                          <li>Contribution à la création de l&#x27;option Cancel For Any Reason pour les voyages susceptibles de changer lorsque les transporteurs n&#x27;autorisent pas les remboursements.</li>
+                          <li>Backend Node.js avec une approche Domain-Driven Design et frontend React.</li>
+                          <li>Stack: React, Typescript, NodeJs, Kubernetes, Google Cloud, PostgreSQL</li>
                       </ul>
                   </div>
-
                 </li>
                 <li class="card-nested">
                   <div class="content has-sidebar">
@@ -581,19 +606,18 @@ h4 > .fa {
                     </p>
                     <p class="text-muted">
                       <small>
-                        <span class="space-right"> Oct 2020 -  Apr 2022  </span>
-                         <span> <i class="fa fa-clock-o icon-left"></i> 1 an 6 mois </span> 
+                        <span class="space-right">oct. 2020 - avr. 2022</span>
+                         <span><i class="fa fa-clock-o icon-left"></i> 1 an 6 mois</span>
                       </small>
                     </p>
                     <p>Développement full-stack d&#x27;une application B2B utilisée dans le secteur du retail, avec des services backend en Python et un frontend React.</p>
                       <ul>
-                          <li> Mise en place d&#x27;outils comme SonarQube pour améliorer la qualité du code. </li>
-                          <li> Migration de la suite de tests de Mocha vers Jest. </li>
-                          <li> Création d&#x27;un club de lecture pour développeurs, avec des sujets comme les micro-frontends. </li>
-                          <li> Stack: React, Typescript, NodeJs, Python, Go, MySQL, Elastic Search </li>
+                          <li>Mise en place d&#x27;outils comme SonarQube pour améliorer la qualité du code.</li>
+                          <li>Migration de la suite de tests de Mocha vers Jest.</li>
+                          <li>Création d&#x27;un club de lecture pour développeurs, avec des sujets comme les micro-frontends.</li>
+                          <li>Stack: React, Typescript, NodeJs, Python, Go, MySQL, Elastic Search</li>
                       </ul>
                   </div>
-
                 </li>
                 <li class="card-nested">
                   <div class="content has-sidebar">
@@ -603,19 +627,18 @@ h4 > .fa {
                     </p>
                     <p class="text-muted">
                       <small>
-                        <span class="space-right"> Jan 2018 -  Oct 2020  </span>
-                         <span> <i class="fa fa-clock-o icon-left"></i> 2 ans 8 mois </span> 
+                        <span class="space-right">janv. 2018 - oct. 2020</span>
+                         <span><i class="fa fa-clock-o icon-left"></i> 2 ans 8 mois</span>
                       </small>
                     </p>
                     <p>INEAT est une société de service informatique dans laquelle j&#x27;interviens sur des projets Javascript</p>
                       <ul>
-                          <li> Création d&#x27;applications React/React Native et intégration avec Redux/Redux Saga ainsi que GraphQL </li>
-                          <li> Etude et mise en place de l&#x27;architecture des applications </li>
-                          <li> Mise en place du système d&#x27;intégration continue avec Jenkins et Azure Devops </li>
-                          <li> Gestion de la publication sur les stores </li>
+                          <li>Création d&#x27;applications React/React Native et intégration avec Redux/Redux Saga ainsi que GraphQL</li>
+                          <li>Etude et mise en place de l&#x27;architecture des applications</li>
+                          <li>Mise en place du système d&#x27;intégration continue avec Jenkins et Azure Devops</li>
+                          <li>Gestion de la publication sur les stores</li>
                       </ul>
                   </div>
-
                 </li>
                 <li class="card-nested">
                   <div class="content has-sidebar">
@@ -625,13 +648,12 @@ h4 > .fa {
                     </p>
                     <p class="text-muted">
                       <small>
-                        <span class="space-right"> Jan 2017 -  Jan 2018  </span>
-                         <span> <i class="fa fa-clock-o icon-left"></i> 11 mois </span> 
+                        <span class="space-right">janv. 2017 - janv. 2018</span>
+                         <span><i class="fa fa-clock-o icon-left"></i> 11 mois</span>
                       </small>
                     </p>
                     <p>Cooptalis st une agence de mobilité collaborant avec plusieurs acteurs de l&#x27;informatique. Je travaille en tant que consultant dans une de ces entreprises partenaires.</p>
                   </div>
-
                 </li>
                 <li class="card-nested">
                   <div class="content has-sidebar">
@@ -641,20 +663,19 @@ h4 > .fa {
                     </p>
                     <p class="text-muted">
                       <small>
-                        <span class="space-right"> Aug 2015 -  Dec 2017  </span>
-                         <span> <i class="fa fa-clock-o icon-left"></i> 2 ans 5 mois </span> 
+                        <span class="space-right">août 2015 - déc. 2017</span>
+                         <span><i class="fa fa-clock-o icon-left"></i> 2 ans 5 mois</span>
                       </small>
                     </p>
                     <p>TAG-IP développe une solution pour le suivi d&#x27;une flotte de véhicule par GPS.</p>
                       <ul>
-                          <li> Développement de l&#x27;API et de micro-services avec Node.JS et Elixir </li>
-                          <li> Création d&#x27;applications clients avec AngularJS, React et React Native </li>
-                          <li> Mise en place du système d&#x27;intégration continue et de déploiement continue avec Gitlab CI, Docker et Rancher </li>
-                          <li> Gestion de projet et de l&#x27;équipe de développement autour de la méthode agile Kanban </li>
-                          <li> Création et mise en place d&#x27;outils pour améliorer le suivi de projet (https://github.com/tagip/forest-guard, https://github.com/tagip/votabia) </li>
+                          <li>Développement de l&#x27;API et de micro-services avec Node.JS et Elixir</li>
+                          <li>Création d&#x27;applications clients avec AngularJS, React et React Native</li>
+                          <li>Mise en place du système d&#x27;intégration continue et de déploiement continue avec Gitlab CI, Docker et Rancher</li>
+                          <li>Gestion de projet et de l&#x27;équipe de développement autour de la méthode agile Kanban</li>
+                          <li>Création et mise en place d&#x27;outils pour améliorer le suivi de projet (https://github.com/tagip/forest-guard, https://github.com/tagip/votabia)</li>
                       </ul>
                   </div>
-
                 </li>
                 <li class="card-nested">
                   <div class="content has-sidebar">
@@ -664,43 +685,41 @@ h4 > .fa {
                     </p>
                     <p class="text-muted">
                       <small>
-                        <span class="space-right"> Aug 2012 -  Jul 2015  </span>
-                         <span> <i class="fa fa-clock-o icon-left"></i> 2 ans 11 mois </span> 
+                        <span class="space-right">août 2012 - juil. 2015</span>
+                         <span><i class="fa fa-clock-o icon-left"></i> 2 ans 11 mois</span>
                       </small>
                     </p>
                     <p>Netapsys est une société de service informatique travaillant avec des grands client à Madagascar et en France</p>
                       <ul>
-                          <li> Développement de projets avec Drupal 6 &amp; 7, Wordpress et Joomla </li>
-                          <li> Analyse des besoins clients, étude technique et estimation des charges </li>
-                          <li> Création de modules personnalisés </li>
-                          <li> Gestion de projet et de l&#x27;équipe de développement autour de la méthode agile Scrum </li>
-                          <li> Déploiement sur les différents environnements </li>
-                          <li> Optimisation des performances avec Boost, Varnish </li>
-                          <li> Configuration de moteurs de recherche avec Solr </li>
+                          <li>Développement de projets avec Drupal 6 &amp; 7, Wordpress et Joomla</li>
+                          <li>Analyse des besoins clients, étude technique et estimation des charges</li>
+                          <li>Création de modules personnalisés</li>
+                          <li>Gestion de projet et de l&#x27;équipe de développement autour de la méthode agile Scrum</li>
+                          <li>Déploiement sur les différents environnements</li>
+                          <li>Optimisation des performances avec Boost, Varnish</li>
+                          <li>Configuration de moteurs de recherche avec Solr</li>
                       </ul>
                   </div>
-
                 </li>
             </ul>
 
-            <h4 id="skills"> <span class="fa fa-lg fa-code"></span> <span class="title">Compétences</span> </h4>
+            <h4 id="skills"><span class="fa fa-lg fa-code"></span> <span class="title">Compétences</span></h4>
             <ul class="list-unstyled">
-                <li class="card-nested skill avancé">
-                  <strong>Développement Web (avancé):</strong> 
-                   <span class="enumeration">HTML</span>  <span class="enumeration">CSS</span>  <span class="enumeration">Javascript</span>  <span class="enumeration">React</span>  <span class="enumeration">AngularJs</span>  <span class="enumeration">Drupal</span>  <span class="enumeration">Wordpress</span> 
-              </li>
-                <li class="card-nested skill avancé">
-                  <strong>Développement Mobile (avancé):</strong> 
-                   <span class="enumeration">React Native</span>  <span class="enumeration">Objective C</span> 
-              </li>
-                <li class="card-nested skill avancé">
-                  <strong>Automatisation (avancé):</strong> 
-                   <span class="enumeration">Jenkins</span>  <span class="enumeration">Gitlab CI</span> 
-              </li>
+                <li class="card-nested skill advanced">
+                  <strong>Développement Web (Avancé):</strong>
+                   <span class="enumeration">HTML</span> <span class="enumeration">CSS</span> <span class="enumeration">Javascript</span> <span class="enumeration">React</span> <span class="enumeration">AngularJs</span> <span class="enumeration">Drupal</span> <span class="enumeration">Wordpress</span>
+                </li>
+                <li class="card-nested skill advanced">
+                  <strong>Développement Mobile (Avancé):</strong>
+                   <span class="enumeration">React Native</span> <span class="enumeration">Objective C</span>
+                </li>
+                <li class="card-nested skill advanced">
+                  <strong>Automatisation (Avancé):</strong>
+                   <span class="enumeration">Jenkins</span> <span class="enumeration">Gitlab CI</span>
+                </li>
             </ul>
-  
-            <h4 id="education"><span class="fa fa-lg fa-mortar-board"></span> <span class="title">Education</span></h4>
-            
+
+            <h4 id="education"><span class="fa fa-lg fa-mortar-board"></span> <span class="title">Formation</span></h4>
             <ul class="list-unstyled">
                 <li class="card-nested">
                   <div class="content has-sidebar">
@@ -710,19 +729,17 @@ h4 > .fa {
                     </p>
                     <p class="text-muted">
                       <small>
-                        Nov 2005 -  Aug 2011 
+                        nov. 2005 - août 2011
                       </small>
                     </p>
                     <i></i>
-                    <div class="space-top labels">
-                      
-                    </div>
+                    <div class="space-top labels"></div>
                   </div>
                 </li>
             </ul>
 
 
-            <h4 id="volunteer-work"><span class="fa fa-lg fa-child"></span> <span class="title">Volontariat</span> </h4>
+            <h4 id="volunteer-work"><span class="fa fa-lg fa-child"></span> <span class="title">Volontariat</span></h4>
             <ul class="list-unstyled">
                 <li class="card-nested">
                   <div class="content has-sidebar">
@@ -732,69 +749,66 @@ h4 > .fa {
                     </p>
                     <p class="text-muted">
                       <small>
-                        Aug 2015 -  Present 
+                        août 2015 - Présent
                       </small>
                     </p>
                     <p>Mattermost est un outil open source de collaboration et de discussion</p>
                     <ul>
-                        <li> Correction de bugs </li>
-                        <li> Création de nouvelles fonctionnalités </li>
-                        <li> Participation à des meetups et rencontres avec les autres collaborateurs  </li>
+                        <li>Correction de bugs</li>
+                        <li>Création de nouvelles fonctionnalités</li>
+                        <li>Participation à des meetups et rencontres avec les autres collaborateurs </li>
                     </ul>
                   </div>
                 </li>
             </ul>
 
-            <h4  id="publications"><span class="fa fa-lg fa-book"></span> <span class="title">Publications</span> </h4>
+            <h4 id="publications"><span class="fa fa-lg fa-book"></span> <span class="title">Publications</span></h4>
             <ul class="list-unstyled">
                 <li class="card-nested">
                   <div class="content has-sidebar">
                     <p class="clear-margin-sm">
                       <strong>
-                         <a href="https://mikaoelitiana.name/un-depot-github-comme-cv/"  target="_blank">Un dépôt Github comme CV</a> 
+                        <a href="https://mikaoelitiana.name/un-depot-github-comme-cv/" target="_blank">Un dépôt Github comme CV</a>
                       </strong>,&nbsp;
                       Mika ANDRIANARIJAONA
                     </p>
                     <p class="text-muted">
-                      <small> Published on: 29 05 2018 </small>
+                      <small>Publié le 29 mai 2018</small>
                     </p>
                     <p class="clear-margin">Créer son CV à la manière geek et le publier sur Github Pages avec Travis CI</p>
                   </div>
-                  
                 </li>
                 <li class="card-nested">
                   <div class="content has-sidebar">
                     <p class="clear-margin-sm">
                       <strong>
-                         <a href="https://mikaoelitiana.name/react-native-android-generer-versioncode-et-versionname-depuis-package-json/"  target="_blank">React Native Android – Générer versionCode et versionName depuis package.json</a> 
+                        <a href="https://mikaoelitiana.name/react-native-android-generer-versioncode-et-versionname-depuis-package-json/" target="_blank">React Native Android – Générer versionCode et versionName depuis package.json</a>
                       </strong>,&nbsp;
                       Mika ANDRIANARIJAONA
                     </p>
                     <p class="text-muted">
-                      <small> Published on: 04 06 2018 </small>
+                      <small>Publié le 4 juin 2018</small>
                     </p>
                     <p class="clear-margin">Faciliter les changements à faire lors de la création d&#x27;une nouvelle version d&#x27;un projet React Native Android</p>
                   </div>
-                  
                 </li>
                 <li class="card-nested">
                   <div class="content has-sidebar">
                     <p class="clear-margin-sm">
                       <strong>
-                         <a href="https://mikaoelitiana.name/generer-un-rapport-de-couverture-de-tests-avec-jest-et-jenkins/"  target="_blank">Générer un rapport de couverture de tests avec Jest et Jenkins</a> 
+                        <a href="https://mikaoelitiana.name/generer-un-rapport-de-couverture-de-tests-avec-jest-et-jenkins/" target="_blank">Générer un rapport de couverture de tests avec Jest et Jenkins</a>
                       </strong>,&nbsp;
                       Mika ANDRIANARIJAONA
                     </p>
                     <p class="text-muted">
-                      <small> Published on: 19 06 2018 </small>
+                      <small>Publié le 19 juin 2018</small>
                     </p>
                     <p class="clear-margin">Dans cet article, j’explique comment publier un rapport de couverture de tests exécutés par Jest dans les builds automatiques Jenkins.</p>
                   </div>
-                  
                 </li>
             </ul>
 
-            <h4 id="interests"> <span class="fa fa-lg fa-heart"></span> <span class="title">Interêts</span> </h4>
+            <h4 id="interests"><span class="fa fa-lg fa-heart"></span> <span class="title">Centres d&#x27;intérêt</span></h4>
             <ul class="list-unstyled">
                 <li class="card-nested">
                   <p>
@@ -818,7 +832,7 @@ h4 > .fa {
             </ul>
 
 
-            <h4 id="languages"><span class="fa fa-lg fa-language"></span> <span class="title">Langues</span> </h4>
+            <h4 id="languages"><span class="fa fa-lg fa-language"></span> <span class="title">Langues</span></h4>
             <p class="card-nested">
                 <span class="enumeration">
                   <strong>Français</strong> (Natif)
@@ -832,12 +846,11 @@ h4 > .fa {
                 <span class="enumeration">
                   <strong>Malgache</strong> (Natif)
                 </span>
-            </ul>
+            </p>
 
           </div>
         </div>
       </section>
     </div>
-    
   </body>
 </html>

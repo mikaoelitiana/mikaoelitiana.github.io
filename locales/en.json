@@ -1,0 +1,170 @@
+{
+  "basics": {
+    "label": "Senior Full-Stack Developer",
+    "summary": "I have been passionate about programming since adolescence. I started by programming on my father's old SHARP EL-5500 calculator in Basic, then attended computer science school to deepen my knowledge and turn that passion into a career. I currently work as a JavaScript developer and use other technologies as needed. I have extensive experience with React, React Native, Node.js, Elixir, Objective-C, Java, and Python. I regularly use continuous integration and DevOps tools such as Docker, GitLab CI, and Jenkins."
+  },
+  "work": [
+    {
+      "id": "isentroniq",
+      "position": "Senior Software Engineer",
+      "summary": "Software design and development."
+    },
+    {
+      "id": "symbiotic-security",
+      "position": "Senior Software Engineer",
+      "summary": "Paris-based position with a hybrid work arrangement."
+    },
+    {
+      "id": "busbud",
+      "position": "Senior Software Developer",
+      "summary": "Developed the busbud.com website, where customers buy bus tickets and manage their trips.",
+      "highlights": [
+        "Helped build the Cancel For Any Reason ancillary product for trips that may change when carriers do not allow refunds.",
+        "Node.js backend using a domain-driven design approach, with a React frontend.",
+        "Stack: React, TypeScript, Node.js, Kubernetes, Google Cloud, PostgreSQL"
+      ]
+    },
+    {
+      "id": "alkemics",
+      "position": "Senior Software Engineer",
+      "summary": "Full-stack development of a B2B application for the retail industry, using Python backend services and a React frontend.",
+      "highlights": [
+        "Introduced tools such as SonarQube to improve code quality.",
+        "Led the migration of the test suite from Mocha to Jest.",
+        "Started a developer book club covering topics such as micro-frontends.",
+        "Stack: React, TypeScript, Node.js, Python, Go, MySQL, Elasticsearch"
+      ]
+    },
+    {
+      "id": "ineat",
+      "position": "Research and Development Engineer",
+      "summary": "Worked at an IT services company on JavaScript projects.",
+      "highlights": [
+        "Built React and React Native applications with Redux, Redux Saga, and GraphQL.",
+        "Designed and implemented application architectures.",
+        "Set up continuous integration with Jenkins and Azure DevOps.",
+        "Managed releases to application stores."
+      ]
+    },
+    {
+      "id": "cooptalis",
+      "position": "Research and Development Engineer",
+      "summary": "Cooptalis is a mobility agency collaborating with several IT companies. I worked as a consultant for one of its partners."
+    },
+    {
+      "id": "tag-ip",
+      "position": "Lead Developer and Project Manager",
+      "summary": "TAG-IP develops a GPS-based vehicle fleet tracking solution.",
+      "highlights": [
+        "Developed the API and microservices with Node.js and Elixir.",
+        "Built client applications with AngularJS, React, and React Native.",
+        "Set up continuous integration and deployment with GitLab CI, Docker, and Rancher.",
+        "Led the development team using the agile Kanban method.",
+        "Created tools to improve project monitoring (https://github.com/tagip/forest-guard, https://github.com/tagip/votabia)."
+      ]
+    },
+    {
+      "id": "netapsys-madagascar",
+      "position": "Drupal Lead Developer and Project Manager",
+      "summary": "Worked at an IT services company serving major clients in Madagascar and France.",
+      "highlights": [
+        "Developed projects with Drupal 6 & 7, WordPress, and Joomla.",
+        "Analyzed client requirements, technical designs, and workload estimates.",
+        "Created custom modules.",
+        "Led projects and development teams using the agile Scrum method.",
+        "Deployed applications across environments.",
+        "Optimized performance with Boost and Varnish.",
+        "Configured Solr search engines."
+      ]
+    }
+  ],
+  "volunteer": [
+    {
+      "id": "mattermost",
+      "position": "React Developer",
+      "summary": "Mattermost is an open-source collaboration and messaging platform.",
+      "highlights": [
+        "Fixed bugs.",
+        "Developed new features.",
+        "Participated in meetups and gatherings with other contributors."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "ispm",
+      "area": "Information and Communication Technologies",
+      "studyType": "Engineering Degree"
+    }
+  ],
+  "awards": [],
+  "publications": [
+    {
+      "id": "github-cv",
+      "name": "A GitHub Repository as a Résumé",
+      "summary": "Create a geek-style résumé and publish it on GitHub Pages with Travis CI."
+    },
+    {
+      "id": "react-native-version-code",
+      "name": "React Native Android – Generate versionCode and versionName from package.json",
+      "summary": "Make it easier to generate a new version of a React Native Android project."
+    },
+    {
+      "id": "jest-jenkins-coverage",
+      "name": "Generate a Test Coverage Report with Jest and Jenkins",
+      "summary": "In this article, I explain how to publish test coverage reports produced by Jest in automated Jenkins builds."
+    }
+  ],
+  "skills": [
+    {
+      "id": "web-development",
+      "name": "Web Development",
+      "level": "Advanced"
+    },
+    {
+      "id": "mobile-development",
+      "name": "Mobile Development",
+      "level": "Advanced"
+    },
+    {
+      "id": "automation",
+      "name": "Automation",
+      "level": "Advanced"
+    }
+  ],
+  "languages": [
+    {
+      "id": "french",
+      "language": "French",
+      "fluency": "Native"
+    },
+    {
+      "id": "english",
+      "language": "English",
+      "fluency": "Good"
+    },
+    {
+      "id": "spanish",
+      "language": "Spanish",
+      "fluency": "High school level"
+    },
+    {
+      "id": "malagasy",
+      "language": "Malagasy",
+      "fluency": "Native"
+    }
+  ],
+  "interests": [
+    {
+      "id": "sport",
+      "name": "Sports",
+      "keywords": ["Basketball", "Swimming"]
+    },
+    {
+      "id": "music",
+      "name": "Music",
+      "keywords": ["Bass guitar"]
+    }
+  ],
+  "references": []
+}

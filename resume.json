@@ -34,12 +34,14 @@
   },
   "work": [
     {
+      "id": "isentroniq",
       "company": "Isentroniq",
       "position": "Ingénieur logiciel senior",
       "startDate": "2026-05",
       "summary": "Conception et développement de logiciels."
     },
     {
+      "id": "symbiotic-security",
       "company": "Symbiotic Security",
       "position": "Ingénieur logiciel senior",
       "startDate": "2026-04",
@@ -47,6 +49,7 @@
       "summary": "Poste basé à Paris, en organisation hybride."
     },
     {
+      "id": "busbud",
       "company": "Busbud",
       "position": "Senior Software Developer",
       "website": "https://busbud.com",
@@ -60,6 +63,7 @@
       ]
     },
     {
+      "id": "alkemics",
       "company": "Alkemics",
       "position": "Senior software engineer",
       "website": "https://alkemics.com",
@@ -74,6 +78,7 @@
       ]
     },
     {
+      "id": "ineat",
       "company": "INEAT",
       "position": "Ingénieur d'étude et développement",
       "website": "http://ineat-conseil.fr",
@@ -88,6 +93,7 @@
       ]
     },
     {
+      "id": "cooptalis",
       "company": "Cooptalis",
       "position": "Ingénieur d'étude et développement",
       "website": "https://www.cooptalis.com",
@@ -97,6 +103,7 @@
       "_highlights": [""]
     },
     {
+      "id": "tag-ip",
       "company": "TAG-IP",
       "position": "Chef de projet et développeur lead",
       "website": "http://tag-ip.com/",
@@ -112,6 +119,7 @@
       ]
     },
     {
+      "id": "netapsys-madagascar",
       "company": "Netapsys Madagascar",
       "position": "Chef de projet et développeur Drupal",
       "website": "http://netapsys.fr/",
@@ -131,6 +139,7 @@
   ],
   "volunteer": [
     {
+      "id": "mattermost",
       "organization": "Mattermost",
       "position": "Développeur React",
       "website": "https://github.com/mattermost",
@@ -145,6 +154,7 @@
   ],
   "education": [
     {
+      "id": "ispm",
       "institution": "Institut Supérieur Polytechnique de Madagascar",
       "area": "Téchnologies de l'Information et de la Communication",
       "studyType": "Ingénieur",
@@ -157,6 +167,7 @@
   "awards": [],
   "publications": [
     {
+      "id": "github-cv",
       "name": "Un dépôt Github comme CV",
       "publisher": "Mika ANDRIANARIJAONA",
       "releaseDate": "2018-05-29",
@@ -164,6 +175,7 @@
       "summary": "Créer son CV à la manière geek et le publier sur Github Pages avec Travis CI"
     },
     {
+      "id": "react-native-version-code",
       "name": "React Native Android – Générer versionCode et versionName depuis package.json",
       "publisher": "Mika ANDRIANARIJAONA",
       "releaseDate": "2018-06-04",
@@ -171,6 +183,7 @@
       "summary": "Faciliter les changements à faire lors de la création d'une nouvelle version d'un projet React Native Android"
     },
     {
+      "id": "jest-jenkins-coverage",
       "name": "Générer un rapport de couverture de tests avec Jest et Jenkins",
       "publisher": "Mika ANDRIANARIJAONA",
       "releaseDate": "2018-06-19",
@@ -180,6 +193,7 @@
   ],
   "skills": [
     {
+      "id": "web-development",
       "name": "Développement Web",
       "level": "Avancé",
       "keywords": [
@@ -193,11 +207,13 @@
       ]
     },
     {
+      "id": "mobile-development",
       "name": "Développement Mobile",
       "level": "Avancé",
       "keywords": ["React Native", "Objective C"]
     },
     {
+      "id": "automation",
       "name": "Automatisation",
       "level": "Avancé",
       "keywords": ["Jenkins", "Gitlab CI"]
@@ -205,28 +221,34 @@
   ],
   "languages": [
     {
+      "id": "french",
       "language": "Français",
       "fluency": "Natif"
     },
     {
+      "id": "english",
       "language": "Anglais",
       "fluency": "Bon"
     },
     {
+      "id": "spanish",
       "language": "Espagnol",
       "fluency": "Niveau Lycée"
     },
     {
+      "id": "malagasy",
       "language": "Malgache",
       "fluency": "Natif"
     }
   ],
   "interests": [
     {
+      "id": "sport",
       "name": "Sport",
       "keywords": ["Basket-Ball", "Natation"]
     },
     {
+      "id": "music",
       "name": "Musique",
       "keywords": ["Guitare basse"]
     }
